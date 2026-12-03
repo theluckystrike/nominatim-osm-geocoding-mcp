@@ -1,0 +1,55 @@
+{
+  "name": "nominatim-osm-geocoding-mcp",
+  "version": "1.0.0",
+  "description": "Live OpenStreetMap Nominatim global geocoding, reverse geocoding, OSM object lookups, structured address search, and geographic bounding boxes over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/nominatim-osm-geocoding-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/nominatim-osm-geocoding-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/nominatim-osm-geocoding-mcp/",
+  "bin": {
+    "nominatim-osm-geocoding-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "nominatim",
+    "openstreetmap",
+    "osm",
+    "geocoding",
+    "reverse-geocoding",
+    "bounding-box",
+    "gis",
+    "cloudflare-workers"
+  ]
+}

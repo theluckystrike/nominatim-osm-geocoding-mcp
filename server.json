@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/nominatim-osm-geocoding-mcp",
+  "title": "Nominatim OSM Geocoding MCP",
+  "description": "Live OpenStreetMap Nominatim global geocoding, reverse geocoding, OSM lookups, and bounding boxes.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/nominatim-osm-geocoding-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/nominatim-osm-geocoding-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nominatim-osm-geocoding-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
